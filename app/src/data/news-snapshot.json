@@ -1,6 +1,1054 @@
 {
-  "generatedAt": "2026-11-25T17:32:50.513732+00:00",
+  "generatedAt": "2026-11-30T18:49:16.257642+00:00",
   "articles": [
+    {
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T18:41:40+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Presidente de Polonia veta ley que liberaliza el acceso al aborto",
+      "url": "https://www.dw.com/es/presidente-de-polonia-veta-ley-que-liberaliza-el-acceso-al-aborto/a-80101332?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-30T18:36:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Bolivia deploys army nationwide amid strike over diesel price hike",
+      "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
+      "publishedAt": "2026-11-30T18:30:37+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Can Eisenkot break Israel’s political deadlock?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss",
+      "publishedAt": "2026-11-30T18:30:09+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "En el inicio del juicio en la CPI, la fiscalía acusa a Duterte de \"matanza deliberada de civiles\" en Filipinas",
+      "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261130-en-el-inicio-del-juicio-en-la-cpi-la-fiscal%C3%ADa-acusa-a-duterte-de-matanza-deliberada-de-civiles-en-filipinas",
+      "publishedAt": "2026-11-30T18:27:34+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Vistry’s muddle-through strategy hits a wall. A summer fundraising would have been safer | Nils Pratley",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/30/vistry-muddle-through-strategy-hits-wall",
+      "publishedAt": "2026-11-30T18:24:27+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Cristiano Ronaldo Jr. entrena por primera vez en el equipo de su padre Al-Nassr",
+      "url": "https://www.dw.com/es/cristiano-ronaldo-jr-entrena-por-primera-vez-en-el-equipo-de-su-padre-al-nassr/a-80101174?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-30T18:23:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Man who stole Meta glasses accidentally recorded himself with them, Canadian police say",
+      "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+      "publishedAt": "2026-11-30T18:21:19+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Anthropic delays AI model release to focus on safer technology",
+      "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss",
+      "publishedAt": "2026-11-30T18:21:19+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Asfura cumple un año de su elección, pero la inflación golpea a Honduras",
+      "url": "https://www.france24.com/es/programas/econom%C3%ADa/20261130-economia-honduras-asfura-crecimiento-eleccion",
+      "publishedAt": "2026-11-30T18:20:21+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+      "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
+      "publishedAt": "2026-11-30T18:19:46+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+      "publishedAt": "2026-11-30T18:19:02+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Kosovo, Albania and Morocco sign onto Board of Peace Gaza force",
+      "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+      "publishedAt": "2026-11-30T18:13:33+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Pakistan and India tussle over Netflix programming",
+      "url": "https://www.aljazeera.com/news/2026/11/30/pakistan-and-india-tussle-over-netflix-programming?traffic_source=rss",
+      "publishedAt": "2026-11-30T18:10:34+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Alemania: ¿se acaba el aislamiento político de la ultraderecha?",
+      "url": "https://www.dw.com/es/alemania-¿se-acaba-el-aislamiento-político-de-la-ultraderecha/a-80100675?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-30T18:08:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Los Angeles residents urged to work from home amid ‘life-threatening’ storm",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+      "publishedAt": "2026-11-30T18:05:53+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "España: Pedro Sánchez da un paso al costado y deja el liderazo del PSOE",
+      "url": "https://www.france24.com/es/video/20261130-espa%C3%B1a-pedro-s%C3%A1nchez-da-un-paso-al-costado-y-deja-liderazo-del-psoe-tras-derrota-en-las-elecciones",
+      "publishedAt": "2026-11-30T18:04:39+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Residents claim victory as ‘monster’ UK warehouse is blocked from expanding",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/astley-whistl-warehouse-blocked-expanding-operations-greater-manchester",
+      "publishedAt": "2026-11-30T18:00:00+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Ukraine says it is ready to compromise, but Russia’s Putin is not",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not?traffic_source=rss",
+      "publishedAt": "2026-11-30T17:58:57+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+      "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss",
+      "publishedAt": "2026-11-30T17:50:11+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Burnham urges Channel 4 to listen to Huw Edwards documentary critics before taking decision on airing – as it happened",
+      "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+      "publishedAt": "2026-11-30T17:46:08+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss",
+      "publishedAt": "2026-11-30T17:44:09+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "North Carolina police investigated after video shows woman dragged from home",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/north-carolina-police-video-woman-dragged",
+      "publishedAt": "2026-11-30T17:41:46+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Nvidia touts new export control as Huang readies for US Congress hearings",
+      "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss",
+      "publishedAt": "2026-11-30T17:36:41+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
+      "publishedAt": "2026-11-30T17:32:01+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+      "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+      "publishedAt": "2026-11-30T17:28:42+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "BBC boss says it faces ‘spiral of decline’ under current funding model",
+      "url": "https://www.theguardian.com/media/2026/nov/30/bbc-boss-spiral-decline-funding-model-licence-fee-matt-brittin",
+      "publishedAt": "2026-11-30T17:27:04+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Bristol men groomed and sexually exploited vulnerable girls, jury told",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/bristol-men-groomed-and-sexually-exploited-vulnerable-girls-jury-told",
+      "publishedAt": "2026-11-30T17:21:50+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Estonia prepares to close Russian border crossings, deepening rift",
+      "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
+      "publishedAt": "2026-11-30T17:19:48+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "What is Ireland’s ‘triple lock’ on military neutrality?",
+      "url": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss",
+      "publishedAt": "2026-11-30T17:19:22+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Did Netanyahu avoid clearing the International Stabilization Force?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss",
+      "publishedAt": "2026-11-30T17:14:24+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "España: el fin de la era Sánchez, bajo la lupa internacional",
+      "url": "https://www.dw.com/es/españa-el-fin-de-la-era-sánchez-bajo-la-lupa-internacional/a-80100139?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-30T17:07:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "US energy projects are getting dirtier as House considers fast-track approvals",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
+      "publishedAt": "2026-11-30T17:00:01+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Níger: tres meses de silencio sobre el paradero del periodista Moussa Kaka",
+      "url": "https://www.france24.com/es/%C3%A1frica/20261130-n%C3%ADger-tres-meses-de-silencio-sobre-el-paradero-del-periodista-moussa-kaka",
+      "publishedAt": "2026-11-30T16:57:34+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
+      "publishedAt": "2026-11-30T16:49:35+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Trump family’s crypto venture under pressure after main token loses over half its value",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value",
+      "publishedAt": "2026-11-30T16:49:18+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/is-russia-ukraine-deal-closer-after-zelenskyys-al-jazeera-interview?traffic_source=rss",
+      "publishedAt": "2026-11-30T16:37:54+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Argentina: comedores comunitarios alertan inseguridad alimentaria y denuncian restricciones",
+      "url": "https://www.france24.com/es/video/20261130-argentina-comedores-comunitarios-alertan-inseguridad-alimentaria-y-denuncian-restricciones",
+      "publishedAt": "2026-11-30T16:32:37+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Giorgia Meloni celebra la victoria de la derecha en España",
+      "url": "https://www.dw.com/es/giorgia-meloni-celebra-la-victoria-de-la-derecha-en-españa/a-80100321?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-30T16:31:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
+      "publishedAt": "2026-11-30T16:23:48+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Modi gov’t advances bid to expand India’s parliament, set quota for women",
+      "url": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss",
+      "publishedAt": "2026-11-30T16:11:39+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss",
+      "publishedAt": "2026-11-30T16:11:21+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "La escuela es la fuente preferida para aprender sobre sexualidad, pero no convence a los jóvenes",
+      "url": "https://www.dw.com/es/la-escuela-es-la-fuente-preferida-para-aprender-sobre-sexualidad-pero-no-convence-a-los-jóvenes/a-80100263?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-30T16:09:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
+      "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support",
+      "publishedAt": "2026-11-30T16:04:22+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Informe desde París: los argumentos de los jueces para condenar a Sarkozy en Francia",
+      "url": "https://www.france24.com/es/video/20261130-informe-desde-par%C3%ADs-los-argumentos-de-los-jueces-para-condenar-a-sarcozy-en-francia",
+      "publishedAt": "2026-11-30T15:55:42+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Informe desde Bruselas: Europa pierde otro bastión de izquierda con la salida de Pedro Sánchez",
+      "url": "https://www.france24.com/es/video/20261130-informe-desde-bruselas-europa-pierde-otro-basti%C3%B3n-de-izquierda-con-la-salida-de-pedro-s%C3%A1nchez",
+      "publishedAt": "2026-11-30T15:54:33+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Informe desde Barcelona: ¿cómo podría verse un gobierno común entre PP y Vox?",
+      "url": "https://www.france24.com/es/video/20261130-informe-desde-barcelona-c%C3%B3mo-podr%C3%ADa-verse-un-gobierno-com%C3%BAn-entre-pp-y-vox",
+      "publishedAt": "2026-11-30T15:52:12+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Irán habría utilizado Starlink para atacar a Estados Unidos en Medio Oriente",
+      "url": "https://www.france24.com/es/video/20261130-ir%C3%A1n-habr%C3%ADa-utilizado-starlink-para-atacar-a-estados-unidos-en-medio-oriente",
+      "publishedAt": "2026-11-30T15:51:16+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Informe desde Guayaquil: cortes de electricidad en pleno conteo de votos de las elecciones locales",
+      "url": "https://www.france24.com/es/video/20261130-informe-desde-guayaquil-cortes-de-electricidad-en-pleno-conteo-de-votos-de-las-elecciones-locales",
+      "publishedAt": "2026-11-30T15:48:19+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T15:46:43+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T15:42:06+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Spain's likely new leader looks to his right as coalition looms",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T15:36:37+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
+      "url": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
+      "publishedAt": "2026-11-30T15:22:27+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
+      "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
+      "publishedAt": "2026-11-30T15:20:40+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+      "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+      "publishedAt": "2026-11-30T15:19:59+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "publishedAt": "2026-11-30T15:10:33+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Duma: cómo Siria y Rusia encubrieron un ataque químico",
+      "url": "https://www.france24.com/es/programas/reporteros/20261130-duma-c%C3%B3mo-siria-y-rusia-encubrieron-un-ataque-qu%C3%ADmico",
+      "publishedAt": "2026-11-30T15:06:16+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "\"La España de Feijóo y Abascal\": así es el proyecto común del PP y Vox",
+      "url": "https://www.france24.com/es/programas/revista-de-prensa/20261130-la-espa%C3%B1a-de-feij%C3%B3o-y-abascal-as%C3%AD-es-el-proyecto-com%C3%BAn-del-pp-y-vox",
+      "publishedAt": "2026-11-30T15:05:20+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "¿La condena de Nicolas Sarkozy tiene algún impacto en el escenario electoral en Francia?",
+      "url": "https://www.france24.com/es/video/20261130-la-condena-de-nicolas-sarkozy-tiene-alg%C3%BAn-impacto-en-el-escenario-electoral-en-francia",
+      "publishedAt": "2026-11-30T15:04:23+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Directo Latam y las reacciones al nombramiento de Trabuco como ministro de Hacienda",
+      "url": "https://www.france24.com/es/video/20261130-directo-latam-y-las-reacciones-al-nombramiento-de-trabuco-como-ministro-de-hacienda",
+      "publishedAt": "2026-11-30T15:02:58+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "La revolución musical en español: ¿por qué el mundo canta cada vez más en nuestro idioma?",
+      "url": "https://www.france24.com/es/programas/en-primera-plana/20261130-la-revoluci%C3%B3n-musical-en-espa%C3%B1ol-por-qu%C3%A9-el-mundo-canta-cada-vez-m%C3%A1s-en-nuestro-idioma",
+      "publishedAt": "2026-11-30T14:56:53+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Duterte ante la Corte Penal Internacional: un juicio que marcará el futuro de Filipinas",
+      "url": "https://www.dw.com/es/duterte-ante-la-corte-penal-internacional-un-juicio-que-marcará-el-futuro-de-filipinas/a-80098900?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-30T14:55:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Elecciones en España: migrantes e Israel, dos elementos de las desinformaciones virales",
+      "url": "https://www.france24.com/es/programas/des-informando/20261130-elecciones-en-espa%C3%B1a-migrantes-e-israel-dos-elementos-de-las-desinformaciones-virales",
+      "publishedAt": "2026-11-30T14:53:01+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Bulgaria opens attempted murder probe over football violence in Marseille",
+      "url": "https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss",
+      "publishedAt": "2026-11-30T14:50:50+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Más de 210.000 latinoamericanos podrán votar en elecciones municipales de España en 2027",
+      "url": "https://www.dw.com/es/más-de-210-000-latinoamericanos-podrán-votar-en-elecciones-municipales-de-españa-en-2027/a-80097805?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-30T14:50:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Informe desde París: Sarkozy es declarado culpable por la trama de financiación libia de su campaña",
+      "url": "https://www.france24.com/es/video/20261130-informe-desde-par%C3%ADs-sarkozy-es-declarado-culpable-por-la-trama-de-financiaci%C3%B3n-libia-de-su-campa%C3%B1a",
+      "publishedAt": "2026-11-30T14:45:23+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T14:28:39+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Trump: Israel no debería atacar a Irán antes de formar un Gobierno estable",
+      "url": "https://www.dw.com/es/trump-israel-no-debería-atacar-a-irán-antes-de-formar-un-gobierno-estable/a-80098295?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-30T14:22:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Sarkozy condenado a cinco años de prisión, pero sin ingreso inmediato",
+      "url": "https://www.france24.com/es/francia/20261130-la-justicia-francesa-declara-culpable-a-sarkozy-por-asociaci%C3%B3n-il%C3%ADcita-en-el-caso-de-la-financiaci%C3%B3n-libia-de-su-campa%C3%B1a",
+      "publishedAt": "2026-11-30T14:14:52+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Companies ‘aggressively promoting’ whole-body MRI scans could breach Australian advertising rules",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/whole-body-mri-scans-companies-aggressively-promoting-could-breach-australian-advertising-rules-ntwnfb",
+      "publishedAt": "2026-11-30T14:00:56+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Kent pupil referred to Prevent after singing Irish protest song at school",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/kent-pupil-referred-prevent-singing-irish-protest-song-school-assembly",
+      "publishedAt": "2026-11-30T14:00:54+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Santiago Abascal: Spain’s far-right leader with an ‘iron grip’ on Vox",
+      "url": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss",
+      "publishedAt": "2026-11-30T13:57:58+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Old Acropolis Museum reopens in Athens for ‘dialogue between past and present’",
+      "url": "https://www.theguardian.com/world/2026/nov/30/old-acropolis-museum-reopens-athens-contemporary-art-antiquities",
+      "publishedAt": "2026-11-30T13:57:01+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Javokhir Sindarov leads Gukesh Dommaraju in World Chess Championship final",
+      "url": "https://www.aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final?traffic_source=rss",
+      "publishedAt": "2026-11-30T13:44:06+00:00",
+      "source": "Al Jazeera",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "aljazeera"
+    },
+    {
+      "title": "Abascal advierte que Vox hará valer sus votos y fija la \"prioridad nacional\" como condición para un acuerdo con el PP",
+      "url": "https://www.france24.com/es/europa/20261130-abascal-advierte-que-vox-har%C3%A1-valer-sus-votos-y-fija-la-prioridad-nacional-como-condici%C3%B3n-para-un-acuerdo-con-el-pp",
+      "publishedAt": "2026-11-30T13:40:22+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Expresidente francés Sarkozy es confirmado culpable en juicio sobre financiación libia",
+      "url": "https://www.dw.com/es/expresidente-francés-sarkozy-es-confirmado-culpable-en-juicio-sobre-financiación-libia/a-80098230?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-30T13:33:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "España gira a la derecha: ¿qué implica esta victoria para el futuro de Europa?",
+      "url": "https://www.france24.com/es/video/20261130-espa%C3%B1a-gira-a-la-derecha-qu%C3%A9-implica-esta-victoria-para-el-futuro-de-europa",
+      "publishedAt": "2026-11-30T13:16:09+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Directo París y la apelación del caso de Sarkozy y la presunta financiación libia en su campaña",
+      "url": "https://www.france24.com/es/video/20261130-directo-par%C3%ADs-y-la-apelaci%C3%B3n-del-caso-de-sarkozy-y-la-presunta-financiaci%C3%B3n-libia-en-su-campa%C3%B1a",
+      "publishedAt": "2026-11-30T13:14:36+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Sarkozy recibe una condena de cinco años de cárcel por la trama de financiación libia",
+      "url": "https://www.france24.com/es/video/20261130-francia-volver%C3%A1-sarkozy-a-prisi%C3%B3n-a-la-espera-del-veredicto-de-apelaci%C3%B3n-por-caso-gadafi",
+      "publishedAt": "2026-11-30T13:13:21+00:00",
+      "source": "France 24 Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "france24"
+    },
+    {
+      "title": "Australia records ‘largest and fastest’ fall in house prices in 40 years as buyers flee market",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/australia-housing-downturn-largest-and-fastest-price-fall-buyers-flee-market-interest-rates",
+      "publishedAt": "2026-11-30T13:01:53+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Wilson government needs to plug 500-megawatt power shortfall by mid-2029, energy market operator says",
+      "url": "https://www.theguardian.com/environment/2026/dec/01/jess-wilson-coalition-victoria-energy-power-supply-shortage",
+      "publishedAt": "2026-11-30T13:01:53+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T12:45:13+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T12:15:33+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Russian tourist killed in South Africa hippo attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T12:09:09+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Duterte se declara no culpable al arrancar su juicio ante la CPI",
+      "url": "https://www.dw.com/es/duterte-se-declara-no-culpable-al-arrancar-su-juicio-ante-la-cpi/a-80095823?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-30T12:07:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+      "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+      "publishedAt": "2026-11-30T12:03:53+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Elecciones en España: PP y Vox obtienen la mayoría absoluta tras un recuento \"de infarto\" ya concluido",
+      "url": "https://www.dw.com/es/elecciones-en-españa-pp-y-vox-obtienen-la-mayoría-absoluta-tras-un-recuento-de-infarto-ya-concluido/live-80089302?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-30T11:45:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Why Senegal's president is threatening to dissolve parliament",
+      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T11:35:34+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T10:37:42+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "El Niño drives drought in Amazon as parts of Europe brace for -15C cold snap",
+      "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
+      "publishedAt": "2026-11-30T10:22:20+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T10:17:10+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T10:07:27+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Kim Jong Un to visit China, says state media",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T09:53:36+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T09:12:54+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "‘You can see a million stars’: a tiny Tasmanian town’s bid to become one of Australia’s only ‘dark sky’ communities",
+      "url": "https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities",
+      "publishedAt": "2026-11-30T08:27:31+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Brazil legend Neymar passes 500 career goals",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T08:07:46+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T07:52:13+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T06:29:34+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T06:28:29+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T06:03:19+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T05:46:03+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "publishedAt": "2026-11-30T05:00:30+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+      "url": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+      "publishedAt": "2026-11-30T04:11:36+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T02:00:50+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+      "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+      "publishedAt": "2026-11-30T01:47:56+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T23:53:23+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T23:19:35+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+      "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+      "publishedAt": "2026-11-29T17:48:30+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T17:36:28+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Indios cubren déficit de mano de obra en Alemania, pero enfrentan riesgos",
+      "url": "https://www.dw.com/es/indios-cubren-déficit-de-mano-de-obra-en-alemania-pero-enfrentan-riesgos/a-80090700?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-29T16:19:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+      "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+      "publishedAt": "2026-11-29T15:00:12+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+      "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+      "publishedAt": "2026-11-29T14:58:55+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Muere a los 85 años Mike Love, cofundador de The Beach Boys",
+      "url": "https://www.dw.com/es/muere-a-los-85-años-mike-love-cofundador-de-the-beach-boys/a-80089775?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-29T09:59:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Why Spain's election is so important",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T08:41:47+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-29T00:15:37+00:00",
+      "source": "BBC News",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "bbc"
+    },
+    {
+      "title": "Palmeiras vence a Estudiantes y conquista su cuarta Copa Libertadores",
+      "url": "https://www.dw.com/es/palmeiras-vence-a-estudiantes-y-conquista-su-cuarta-copa-libertadores/a-80088539?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-28T22:32:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+      "publishedAt": "2026-11-28T21:47:53+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+      "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+      "publishedAt": "2026-11-28T21:40:35+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+      "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+      "publishedAt": "2026-11-28T20:40:49+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+      "publishedAt": "2026-11-28T18:44:41+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "BUNDESLIGA: escuche el partido VfB Stuttgart vs. Eintracht Frankfurt",
+      "url": "https://www.dw.com/es/bundesliga-escuche-el-partido-vfb-stuttgart-vs-eintracht-frankfurt/a-80086944?maca=spa-rss-sp-all-1122-rdf",
+      "publishedAt": "2026-11-28T17:13:00+00:00",
+      "source": "DW Español",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "dw"
+    },
+    {
+      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+      "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+      "publishedAt": "2026-11-28T16:00:44+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+      "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+      "publishedAt": "2026-11-28T12:14:49+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Palestinian tells of ‘devastating’ struggle after being made redundant by  EU in Gaza",
+      "url": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access",
+      "publishedAt": "2026-11-28T06:00:34+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Momentous decision looms after judges call for Netanyahu charges to be dropped",
+      "url": "https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges",
+      "publishedAt": "2026-11-27T10:48:29+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
+      "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
+      "publishedAt": "2026-11-27T06:00:56+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Israeli strikes kill 16 schoolchildren so far this month, Gaza ministry says",
+      "url": "https://www.theguardian.com/world/2026/nov/26/gaza-ministry-schoolchildren-killed-this-month-israel-strikes",
+      "publishedAt": "2026-11-26T20:33:07+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Oxford museum displays seized belongings of Naga freedom fighter Gaidinliu for first time",
+      "url": "https://www.theguardian.com/culture/2026/nov/26/oxford-pitt-rivers-museum-naga-gaidinliu",
+      "publishedAt": "2026-11-26T19:03:47+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "Politician hosts 400,000 guests at daughter’s wedding in India’s poorest state",
+      "url": "https://www.theguardian.com/world/2026/nov/26/india-anant-singh-hosts-400000-guests-wedding-guests-daughter",
+      "publishedAt": "2026-11-26T15:41:42+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record",
+      "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
+      "publishedAt": "2026-11-26T12:37:42+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
+    {
+      "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
+      "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
+      "publishedAt": "2026-11-26T00:39:10+00:00",
+      "source": "The Guardian",
+      "firstSeenAt": "2026-11-30T18:49:16.257642+00:00",
+      "sourceId": "guardian"
+    },
     {
       "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
       "url": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
@@ -1179,8 +2227,8 @@
       "language": "en",
       "region": "Reino Unido / internacional",
       "status": "ok",
-      "lastSuccessAt": "2026-11-25T17:32:50.513732+00:00",
-      "count": 27
+      "lastSuccessAt": "2026-11-30T18:49:16.257642+00:00",
+      "count": 26
     },
     {
       "id": "guardian",
@@ -1189,7 +2237,7 @@
       "language": "en",
       "region": "Reino Unido / internacional",
       "status": "ok",
-      "lastSuccessAt": "2026-11-25T17:32:50.513732+00:00",
+      "lastSuccessAt": "2026-11-30T18:49:16.257642+00:00",
       "count": 45
     },
     {
@@ -1199,8 +2247,8 @@
       "language": "es",
       "region": "Alemania / internacional",
       "status": "ok",
-      "lastSuccessAt": "2026-11-25T17:32:50.513732+00:00",
-      "count": 27
+      "lastSuccessAt": "2026-11-30T18:49:16.257642+00:00",
+      "count": 16
     },
     {
       "id": "france24",
@@ -1209,7 +2257,7 @@
       "language": "es",
       "region": "Francia / internacional",
       "status": "ok",
-      "lastSuccessAt": "2026-11-25T17:32:50.513732+00:00",
+      "lastSuccessAt": "2026-11-30T18:49:16.257642+00:00",
       "count": 24
     },
     {
@@ -1219,13 +2267,23 @@
       "language": "en",
       "region": "Catar / Oriente Medio",
       "status": "ok",
-      "lastSuccessAt": "2026-11-25T17:32:50.513732+00:00",
+      "lastSuccessAt": "2026-11-30T18:49:16.257642+00:00",
       "count": 25
     }
   ],
   "observations": [
     {
       "at": "2026-11-25T17:32:50.513732+00:00",
+      "sources": [
+        "bbc",
+        "guardian",
+        "dw",
+        "france24",
+        "aljazeera"
+      ]
+    },
+    {
+      "at": "2026-11-30T18:49:16.257642+00:00",
       "sources": [
         "bbc",
         "guardian",

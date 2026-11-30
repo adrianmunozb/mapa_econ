@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-25T17:36:58.398904+00:00",
+  "generatedAt": "2026-11-30T18:49:16.170280+00:00",
   "countries": {
     "USA": {
       "currency": "USD",
-      "date": "2026-11-24",
+      "date": "2026-11-27",
       "frequency": "daily",
       "source": {
         "name": "U.S. Treasury",
@@ -14,7 +14,7 @@
       "points": [
         {
           "months": 3,
-          "yield": 4.36
+          "yield": 4.35
         },
         {
           "months": 6,
@@ -22,41 +22,41 @@
         },
         {
           "months": 12,
-          "yield": 4.59
+          "yield": 4.61
         },
         {
           "months": 24,
-          "yield": 4.63
-        },
-        {
-          "months": 36,
-          "yield": 4.67
-        },
-        {
-          "months": 60,
           "yield": 4.69
         },
         {
+          "months": 36,
+          "yield": 4.72
+        },
+        {
+          "months": 60,
+          "yield": 4.74
+        },
+        {
           "months": 84,
-          "yield": 4.79
+          "yield": 4.82
         },
         {
           "months": 120,
-          "yield": 4.91
+          "yield": 4.94
         },
         {
           "months": 240,
-          "yield": 5.33
+          "yield": 5.36
         },
         {
           "months": 360,
-          "yield": 5.3
+          "yield": 5.33
         }
       ]
     },
     "CAN": {
       "currency": "CAD",
-      "date": "2026-11-24",
+      "date": "2026-11-27",
       "frequency": "daily",
       "source": {
         "name": "Bank of Canada",
@@ -67,23 +67,23 @@
       "points": [
         {
           "months": 24,
-          "yield": 3.24
+          "yield": 3.27
         },
         {
           "months": 36,
-          "yield": 3.33
+          "yield": 3.35
         },
         {
           "months": 60,
-          "yield": 3.42
+          "yield": 3.44
         },
         {
           "months": 84,
-          "yield": 3.5
+          "yield": 3.53
         },
         {
           "months": 120,
-          "yield": 3.67
+          "yield": 3.69
         }
       ]
     },
@@ -175,7 +175,7 @@
     },
     "DEU": {
       "currency": "EUR",
-      "date": "2026-11-25",
+      "date": "2026-11-30",
       "frequency": "daily",
       "source": {
         "name": "Deutsche Bundesbank",
@@ -186,56 +186,68 @@
       "points": [
         {
           "months": 12,
-          "yield": 2.96
+          "yield": 3.0
         },
         {
           "months": 24,
-          "yield": 3.03
+          "yield": 3.07
         },
         {
           "months": 36,
-          "yield": 3.02
+          "yield": 3.06
         },
         {
           "months": 60,
-          "yield": 3.04
+          "yield": 3.08
         },
         {
           "months": 84,
-          "yield": 3.13
+          "yield": 3.17
         },
         {
           "months": 120,
-          "yield": 3.3
+          "yield": 3.34
         },
         {
           "months": 180,
-          "yield": 3.49
+          "yield": 3.54
         },
         {
           "months": 240,
-          "yield": 3.6
+          "yield": 3.65
         },
         {
           "months": 360,
-          "yield": 3.72
+          "yield": 3.76
         }
       ]
     },
     "AUS": {
       "currency": "AUD",
-      "date": "2026-09",
-      "frequency": "monthly",
+      "date": "2026-11-25",
+      "frequency": "daily",
       "source": {
-        "name": "OECD · Main Economic Indicators via FRED",
-        "url": "https://fred.stlouisfed.org/series/IRLTLT01AUM156N",
+        "name": "Reserve Bank of Australia · Statistical Table F2",
+        "url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
         "license": "Official data; attribution required"
       },
-      "method": "10-year government benchmark yield, monthly average. Other maturities unavailable.",
+      "method": "RBA-assessed closing yields on Australian Government bonds, interpolated at 2, 3, 5 and 10 years; daily observations.",
       "points": [
         {
+          "months": 24,
+          "yield": 4.586
+        },
+        {
+          "months": 36,
+          "yield": 4.474
+        },
+        {
+          "months": 60,
+          "yield": 4.503
+        },
+        {
           "months": 120,
-          "yield": 5.283
+          "yield": 4.823
         }
       ]
     },
@@ -394,7 +406,7 @@
     },
     "JPN": {
       "currency": "JPY",
-      "date": "2026-11-24",
+      "date": "2026-11-27",
       "frequency": "daily",
       "source": {
         "name": "Ministry of Finance Japan · JGB interest-rate information",
@@ -405,47 +417,47 @@
       "points": [
         {
           "months": 12,
-          "yield": 1.63
+          "yield": 1.627
         },
         {
           "months": 24,
-          "yield": 1.783
+          "yield": 1.761
         },
         {
           "months": 36,
-          "yield": 1.873
+          "yield": 1.842
         },
         {
           "months": 60,
-          "yield": 2.141
+          "yield": 2.086
         },
         {
           "months": 84,
-          "yield": 2.344
+          "yield": 2.285
         },
         {
           "months": 120,
-          "yield": 2.781
+          "yield": 2.709
         },
         {
           "months": 180,
-          "yield": 3.352
+          "yield": 3.294
         },
         {
           "months": 240,
-          "yield": 3.668
+          "yield": 3.615
         },
         {
           "months": 300,
-          "yield": 3.994
+          "yield": 3.92
         },
         {
           "months": 360,
-          "yield": 3.99
+          "yield": 3.931
         },
         {
           "months": 480,
-          "yield": 4.047
+          "yield": 4.027
         }
       ]
     },
@@ -516,7 +528,7 @@
     },
     "NOR": {
       "currency": "NOK",
-      "date": "2026-11-24",
+      "date": "2026-11-27",
       "frequency": "daily",
       "source": {
         "name": "Norges Bank · Generic yields",
@@ -527,31 +539,31 @@
       "points": [
         {
           "months": 3,
-          "yield": 4.722
+          "yield": 4.729
         },
         {
           "months": 6,
-          "yield": 4.771
+          "yield": 4.766
         },
         {
           "months": 12,
-          "yield": 4.773
+          "yield": 4.763
         },
         {
           "months": 36,
-          "yield": 4.42
+          "yield": 4.402
         },
         {
           "months": 60,
-          "yield": 4.238
+          "yield": 4.218
         },
         {
           "months": 84,
-          "yield": 4.163
+          "yield": 4.137
         },
         {
           "months": 120,
-          "yield": 4.137
+          "yield": 4.108
         }
       ]
     },
@@ -625,7 +637,7 @@
     },
     "SWE": {
       "currency": "SEK",
-      "date": "2026-11-24",
+      "date": "2026-11-27",
       "frequency": "daily",
       "source": {
         "name": "Sveriges Riksbank · SWEA API",
@@ -636,19 +648,19 @@
       "points": [
         {
           "months": 24,
-          "yield": 2.64
+          "yield": 2.69
         },
         {
           "months": 60,
-          "yield": 2.757
+          "yield": 2.797
         },
         {
           "months": 84,
-          "yield": 2.822
+          "yield": 2.868
         },
         {
           "months": 120,
-          "yield": 2.955
+          "yield": 3.002
         }
       ]
     },
@@ -699,7 +711,7 @@
     },
     "GBR": {
       "currency": "GBP",
-      "date": "2026-11-24",
+      "date": "2026-11-27",
       "frequency": "daily",
       "source": {
         "name": "Bank of England · UK nominal yield curve",
@@ -710,51 +722,51 @@
       "points": [
         {
           "months": 6,
-          "yield": 4.270019410286218
+          "yield": 4.310075515914405
         },
         {
           "months": 12,
-          "yield": 4.429290387631377
+          "yield": 4.452371286815246
         },
         {
           "months": 24,
-          "yield": 4.65776494549517
+          "yield": 4.666633765206702
         },
         {
           "months": 36,
-          "yield": 4.736922173730733
+          "yield": 4.739302658312011
         },
         {
           "months": 60,
-          "yield": 4.828515654897243
+          "yield": 4.82096562041367
         },
         {
           "months": 84,
-          "yield": 4.952470557982477
+          "yield": 4.939573651313379
         },
         {
           "months": 120,
-          "yield": 5.1795635492111085
+          "yield": 5.164335766903749
         },
         {
           "months": 180,
-          "yield": 5.510971082122273
+          "yield": 5.494687899217449
         },
         {
           "months": 240,
-          "yield": 5.685653026168696
+          "yield": 5.668157589377055
         },
         {
           "months": 300,
-          "yield": 5.730245619770249
+          "yield": 5.7117501365548335
         },
         {
           "months": 360,
-          "yield": 5.676553893136433
+          "yield": 5.656353650359133
         },
         {
           "months": 480,
-          "yield": 5.299908112626701
+          "yield": 5.275687783404868
         }
       ]
     },
@@ -828,7 +840,7 @@
     },
     "SGP": {
       "currency": "SGD",
-      "date": "2026-11-25",
+      "date": "2026-11-30",
       "frequency": "daily",
       "source": {
         "name": "Monetary Authority of Singapore · Daily SGS Prices",
@@ -847,37 +859,37 @@
         },
         {
           "months": 24,
-          "yield": 1.96
+          "yield": 1.99
         },
         {
           "months": 60,
-          "yield": 1.97
+          "yield": 2.01
         },
         {
           "months": 120,
-          "yield": 2.15
+          "yield": 2.17
         },
         {
           "months": 180,
-          "yield": 2.24
+          "yield": 2.25
         },
         {
           "months": 240,
-          "yield": 2.28
+          "yield": 2.27
         },
         {
           "months": 360,
-          "yield": 2.33
+          "yield": 2.32
         },
         {
           "months": 600,
-          "yield": 2.54
+          "yield": 2.52
         }
       ]
     },
     "CHN": {
       "currency": "CNY",
-      "date": "2026-11-25",
+      "date": "2026-11-30",
       "frequency": "daily",
       "source": {
         "name": "MOF-China Government Bond Yield Curve · ChinaBond",
@@ -888,35 +900,35 @@
       "points": [
         {
           "months": 3,
-          "yield": 1.2051
+          "yield": 1.2
         },
         {
           "months": 6,
-          "yield": 1.2096
+          "yield": 1.2
         },
         {
           "months": 12,
-          "yield": 1.182
+          "yield": 1.1733
         },
         {
           "months": 24,
-          "yield": 1.2244
+          "yield": 1.2021
         },
         {
           "months": 36,
-          "yield": 1.2312
+          "yield": 1.2073
         },
         {
           "months": 60,
-          "yield": 1.3262
+          "yield": 1.3162
         },
         {
           "months": 84,
-          "yield": 1.4382
+          "yield": 1.3975
         },
         {
           "months": 120,
-          "yield": 1.5914
+          "yield": 1.584
         },
         {
           "months": 180,
@@ -924,15 +936,15 @@
         },
         {
           "months": 240,
-          "yield": 2.0399
+          "yield": 2.0473
         },
         {
           "months": 300,
-          "yield": 2.0578
+          "yield": 2.067
         },
         {
           "months": 360,
-          "yield": 2.061
+          "yield": 2.0706
         }
       ]
     },
@@ -1228,7 +1240,7 @@
     },
     "MYS": {
       "currency": "MYR",
-      "date": "2026-11-25",
+      "date": "2026-11-30",
       "frequency": "daily",
       "source": {
         "name": "Bank Negara Malaysia · Benchmark Yields",
@@ -1239,19 +1251,19 @@
       "points": [
         {
           "months": 36,
-          "yield": 3.35
+          "yield": 3.36
         },
         {
           "months": 60,
-          "yield": 3.52
+          "yield": 3.58
         },
         {
           "months": 84,
-          "yield": 3.73
+          "yield": 3.75
         },
         {
           "months": 120,
-          "yield": 3.79
+          "yield": 3.8
         }
       ]
     },
@@ -1274,7 +1286,7 @@
     },
     "TWN": {
       "currency": "TWD",
-      "date": "2026-09",
+      "date": "2026-10",
       "frequency": "monthly",
       "source": {
         "name": "Central Bank of the Republic of China (Taiwan) · statistical database",
@@ -1285,13 +1297,13 @@
       "points": [
         {
           "months": 120,
-          "yield": 1.92
+          "yield": 2.01
         }
       ]
     },
     "RUS": {
       "currency": "RUB",
-      "date": "2026-11-25",
+      "date": "2026-11-30",
       "frequency": "daily",
       "source": {
         "name": "Bank of Russia · government bond zero-coupon yield curve",
@@ -1302,47 +1314,47 @@
       "points": [
         {
           "months": 3,
-          "yield": 13.6
+          "yield": 13.62
         },
         {
           "months": 6,
-          "yield": 13.81
+          "yield": 13.87
         },
         {
           "months": 12,
-          "yield": 14.23
+          "yield": 14.31
         },
         {
           "months": 24,
-          "yield": 15.04
+          "yield": 15.08
         },
         {
           "months": 36,
-          "yield": 15.66
+          "yield": 15.67
         },
         {
           "months": 60,
-          "yield": 16.45
+          "yield": 16.41
         },
         {
           "months": 84,
-          "yield": 16.85
+          "yield": 16.77
         },
         {
           "months": 120,
-          "yield": 17.07
+          "yield": 16.99
         },
         {
           "months": 180,
-          "yield": 17.22
+          "yield": 17.1
         },
         {
           "months": 240,
-          "yield": 17.31
+          "yield": 17.17
         },
         {
           "months": 360,
-          "yield": 17.47
+          "yield": 17.28
         }
       ]
     },
@@ -1520,9 +1532,9 @@
     }
   },
   "warnings": [
-    "oecd: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-    "thailand: 403 Client Error: Forbidden for url: https://www.thaibma.or.th/yieldcurve/gov/2026-11-25",
-    "australia: 403 Client Error: Forbidden for url: https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
+    "oecd: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)",
+    "france: 403 Client Error: Forbidden for url: https://www.banque-france.fr/fr/statistiques/taux-et-cours/indices-obligataires-2026-11-29",
+    "thailand: 403 Client Error: Forbidden for url: https://www.thaibma.or.th/yieldcurve/gov/2026-11-30",
     "new_zealand: 403 Client Error: Forbidden for url: https://www.rbnz.govt.nz/statistics/series/%20exchange-and-interest-rates/wholesale-interest-rates",
     "botswana: Bank of Botswana daily bond-yield workbook link was not found"
   ]

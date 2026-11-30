@@ -1,6 +1,6 @@
 # Verificación contra fuente primaria
 
-Generado con `python -m wem verify` el 2026-11-25. Compara lo que publica la app
+Generado con `python -m wem verify` el 2026-11-30. Compara lo que publica la app
 con la institución que produce cada dato. Muestra: DEU, ESP, ITA, FRA, GRC, PRT, NLD, BGR.
 
 ## 1. Tipo oficial de la zona euro (BIS en la app) frente al BCE
@@ -38,7 +38,7 @@ Por eso el diferencial se calcula aparte (sección 2) y no restando valores de e
 
 | País | App 10A (%) | Fecha app | Fuente app | Eurostat mismo mes (%) | Dif. (pb) | Eurostat último (%) | Desfase (meses) | Veredicto |
 |---|---:|---|---|---:|---:|---:|---:|---|
-| DEU | 3.300 | 2026-11-25 | Deutsche Bundesbank | — | — | 3.416 (2026-10) | -1 | OK |
+| DEU | 3.340 | 2026-11-30 | Deutsche Bundesbank | — | — | 3.416 (2026-10) | -1 | OK |
 | ESP | 4.070 | 2026-10 | Banco de España · table 22.7 | 4.066 | 0.4 | 4.066 (2026-10) | 0 | OK |
 | ITA | 4.680 | 2026-10 | Eurostat · EMU convergence criterion bond yields | 4.680 | 0.0 | 4.680 (2026-10) | 0 | OK |
 | FRA | 4.766 | 2026-11-24 | Banque de France · CNO-TEC | — | — | 4.890 (2026-10) | -1 | OK |
