@@ -1,6 +1,6 @@
 # Verificación contra fuente primaria
 
-Generado con `python -m wem verify` el 2026-11-25. Compara lo que publica la app
+Generado con `python -m wem verify` el 2026-12-07. Compara lo que publica la app
 con la institución que produce cada dato. Muestra: DEU, ESP, ITA, FRA, GRC, PRT, NLD, BGR.
 
 ## 1. Tipo oficial de la zona euro (BIS en la app) frente al BCE
@@ -9,9 +9,9 @@ Fuente primaria: [ECB Data Portal, facilidad de depósito (DFR)](https://data.ec
 
 | País | App | Periodo app | BCE (DFR) | Fecha BCE | Veredicto |
 |---|---:|---|---:|---|---|
-| DEU | 2.50 | 2026-11 | 2.50 | 2026-09-16 | OK |
-| ESP | 2.50 | 2026-11 | 2.50 | 2026-09-16 | OK |
-| BGR | 2.50 | 2026-11 | 2.50 | 2026-09-16 | OK |
+| DEU | 2.50 | 2026-12 | 2.50 | 2026-09-16 | OK |
+| ESP | 2.50 | 2026-12 | 2.50 | 2026-09-16 | OK |
+| BGR | 2.50 | 2026-12 | 2.50 | 2026-09-16 | OK |
 
 ## 2. Prima de riesgo frente al Bund (pb)
 
@@ -38,7 +38,7 @@ Por eso el diferencial se calcula aparte (sección 2) y no restando valores de e
 
 | País | App 10A (%) | Fecha app | Fuente app | Eurostat mismo mes (%) | Dif. (pb) | Eurostat último (%) | Desfase (meses) | Veredicto |
 |---|---:|---|---|---:|---:|---:|---:|---|
-| DEU | 3.300 | 2026-11-25 | Deutsche Bundesbank | — | — | 3.416 (2026-10) | -1 | OK |
+| DEU | 3.290 | 2026-12-07 | Deutsche Bundesbank | — | — | 3.416 (2026-10) | -2 | OK |
 | ESP | 4.070 | 2026-10 | Banco de España · table 22.7 | 4.066 | 0.4 | 4.066 (2026-10) | 0 | OK |
 | ITA | 4.680 | 2026-10 | Eurostat · EMU convergence criterion bond yields | 4.680 | 0.0 | 4.680 (2026-10) | 0 | OK |
 | FRA | 4.766 | 2026-11-24 | Banque de France · CNO-TEC | — | — | 4.890 (2026-10) | -1 | OK |
@@ -55,7 +55,7 @@ conceptos distintos, así que se tolera hasta 0.5 pp.
 
 | País | App (%) | Mes app | IPCA mismo mes (%) | Dif. (pp) | Veredicto |
 |---|---:|---|---:|---:|---|
-| DEU | 2.76 | 2026-10 | 2.90 | -0.14 | OK |
+| DEU | 2.85 | 2026-10 | 2.90 | -0.05 | OK |
 | ESP | 4.92 | 2026-09 | 5.00 | -0.08 | OK |
 | ITA | 4.18 | 2026-09 | 4.20 | -0.02 | OK |
 | FRA | 3.08 | 2026-09 | 3.40 | -0.32 | OK |
