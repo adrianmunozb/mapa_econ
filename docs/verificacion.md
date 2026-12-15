@@ -1,6 +1,6 @@
 # Verificación contra fuente primaria
 
-Generado con `python -m wem verify` el 2026-11-25. Compara lo que publica la app
+Generado con `python -m wem verify` el 2026-12-15. Compara lo que publica la app
 con la institución que produce cada dato. Muestra: DEU, ESP, ITA, FRA, GRC, PRT, NLD, BGR.
 
 ## 1. Tipo oficial de la zona euro (BIS en la app) frente al BCE
@@ -9,9 +9,9 @@ Fuente primaria: [ECB Data Portal, facilidad de depósito (DFR)](https://data.ec
 
 | País | App | Periodo app | BCE (DFR) | Fecha BCE | Veredicto |
 |---|---:|---|---:|---|---|
-| DEU | 2.50 | 2026-11 | 2.50 | 2026-09-16 | OK |
-| ESP | 2.50 | 2026-11 | 2.50 | 2026-09-16 | OK |
-| BGR | 2.50 | 2026-11 | 2.50 | 2026-09-16 | OK |
+| DEU | 2.50 | 2026-12 | 2.50 | 2026-09-16 | OK |
+| ESP | 2.50 | 2026-12 | 2.50 | 2026-09-16 | OK |
+| BGR | 2.50 | 2026-12 | 2.50 | 2026-09-16 | OK |
 
 ## 2. Prima de riesgo frente al Bund (pb)
 
@@ -21,13 +21,13 @@ con el mismo valor tres meses seguidos (no son precios de mercado).
 
 | País | App (pb) | Mes app | Eurostat hoy (pb) | Mes Eurostat | Veredicto |
 |---|---:|---|---:|---|---|
-| DEU | 0.0 | 2026-10 | 0.0 | 2026-10 | OK |
-| ESP | 65.0 | 2026-10 | 65.0 | 2026-10 | OK |
-| ITA | 126.4 | 2026-10 | 126.4 | 2026-10 | OK |
-| FRA | 147.4 | 2026-10 | 147.4 | 2026-10 | OK |
-| GRC | 99.4 | 2026-10 | 99.4 | 2026-10 | OK |
-| PRT | 50.1 | 2026-10 | 50.1 | 2026-10 | OK |
-| NLD | 11.9 | 2026-10 | 11.9 | 2026-10 | OK |
+| DEU | 0.0 | 2026-11 | 0.0 | 2026-11 | OK |
+| ESP | 59.5 | 2026-11 | 59.5 | 2026-11 | OK |
+| ITA | 120.4 | 2026-11 | 120.4 | 2026-11 | OK |
+| FRA | 151.7 | 2026-11 | 151.7 | 2026-11 | OK |
+| GRC | 89.7 | 2026-11 | 89.7 | 2026-11 | OK |
+| PRT | 44.6 | 2026-11 | 44.6 | 2026-11 | OK |
+| NLD | 9.9 | 2026-11 | 9.9 | 2026-11 | OK |
 | BGR | — | — | — | — | excluido: serie sin variación |
 
 ## 3. Capa de bonos (rentabilidad a 10 años) frente a Eurostat
@@ -38,14 +38,14 @@ Por eso el diferencial se calcula aparte (sección 2) y no restando valores de e
 
 | País | App 10A (%) | Fecha app | Fuente app | Eurostat mismo mes (%) | Dif. (pb) | Eurostat último (%) | Desfase (meses) | Veredicto |
 |---|---:|---|---|---:|---:|---:|---:|---|
-| DEU | 3.300 | 2026-11-25 | Deutsche Bundesbank | — | — | 3.416 (2026-10) | -1 | OK |
-| ESP | 4.070 | 2026-10 | Banco de España · table 22.7 | 4.066 | 0.4 | 4.066 (2026-10) | 0 | OK |
-| ITA | 4.680 | 2026-10 | Eurostat · EMU convergence criterion bond yields | 4.680 | 0.0 | 4.680 (2026-10) | 0 | OK |
-| FRA | 4.766 | 2026-11-24 | Banque de France · CNO-TEC | — | — | 4.890 (2026-10) | -1 | OK |
-| GRC | 4.410 | 2026-10 | Eurostat · EMU convergence criterion bond yields | 4.410 | 0.0 | 4.410 (2026-10) | 0 | OK |
-| PRT | 3.917 | 2026-10 | Eurostat · EMU convergence criterion bond yields | 3.917 | 0.0 | 3.917 (2026-10) | 0 | OK |
-| NLD | 3.535 | 2026-10 | Eurostat · EMU convergence criterion bond yields | 3.535 | 0.0 | 3.535 (2026-10) | 0 | OK |
-| BGR | 4.090 | 2026-10 | Eurostat · EMU convergence criterion bond yields | 4.090 | 0.0 | 4.090 (2026-10) | 0 | OK |
+| DEU | 3.180 | 2026-12-14 | Deutsche Bundesbank | — | — | 3.293 (2026-11) | -1 | OK |
+| ESP | 4.070 | 2026-10 | Banco de España · table 22.7 | 4.066 | 0.4 | 3.888 (2026-11) | 1 | OK |
+| ITA | 4.497 | 2026-11 | Eurostat · EMU convergence criterion bond yields | 4.497 | 0.0 | 4.497 (2026-11) | 0 | OK |
+| FRA | 4.766 | 2026-11-24 | Banque de France · CNO-TEC | 4.810 | -4.4 | 4.810 (2026-11) | 0 | OK |
+| GRC | 4.190 | 2026-11 | Eurostat · EMU convergence criterion bond yields | 4.190 | 0.0 | 4.190 (2026-11) | 0 | OK |
+| PRT | 3.739 | 2026-11 | Eurostat · EMU convergence criterion bond yields | 3.739 | 0.0 | 3.739 (2026-11) | 0 | OK |
+| NLD | 3.392 | 2026-11 | Eurostat · EMU convergence criterion bond yields | 3.392 | 0.0 | 3.392 (2026-11) | 0 | OK |
+| BGR | 4.090 | 2026-11 | Eurostat · EMU convergence criterion bond yields | 4.090 | 0.0 | 4.090 (2026-11) | 0 | OK |
 
 ## 4. Inflación (FMI en la app) frente al IPCA de Eurostat
 
@@ -55,13 +55,13 @@ conceptos distintos, así que se tolera hasta 0.5 pp.
 
 | País | App (%) | Mes app | IPCA mismo mes (%) | Dif. (pp) | Veredicto |
 |---|---:|---|---:|---:|---|
-| DEU | 2.76 | 2026-10 | 2.90 | -0.14 | OK |
-| ESP | 4.92 | 2026-09 | 5.00 | -0.08 | OK |
-| ITA | 4.18 | 2026-09 | 4.20 | -0.02 | OK |
-| FRA | 3.08 | 2026-09 | 3.40 | -0.32 | OK |
-| GRC | 5.05 | 2026-09 | 5.10 | -0.05 | OK |
+| DEU | 2.61 | 2026-11 | 2.70 | -0.09 | OK |
+| ESP | 4.87 | 2026-10 | 4.90 | -0.03 | OK |
+| ITA | 5.51 | 2026-10 | 5.60 | -0.09 | OK |
+| FRA | 3.40 | 2026-10 | 3.70 | -0.30 | OK |
+| GRC | 5.74 | 2026-10 | 5.70 | 0.04 | OK |
 | PRT | 3.04 | 2026-07 | 3.10 | -0.06 | OK |
-| NLD | 3.43 | 2026-09 | 3.00 | 0.43 | OK |
+| NLD | 3.71 | 2026-10 | 3.30 | 0.41 | OK |
 | BGR | 6.05 | 2026-10 | 5.90 | 0.15 | OK |
 
 **Filas que requieren atención: 0.**
